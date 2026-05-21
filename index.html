@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FX Clientes WiFi</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#000;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:430px;
+    background:#050505;
+    border-radius:30px;
+    padding:40px 25px;
+    border:2px solid #7CFC00;
+    box-shadow:0 0 40px rgba(124,252,0,0.20);
+}
+
+.title{
+    text-align:center;
+    font-size:72px;
+    font-weight:900;
+    background:linear-gradient(180deg,#b6ff00,#7CFC00);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    letter-spacing:2px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#ffffff;
+    font-size:21px;
+    margin-top:10px;
+}
+
+.line{
+    width:180px;
+    height:3px;
+    background:#7CFC00;
+    margin:30px auto;
+    border-radius:50px;
+    box-shadow:0 0 20px #7CFC00;
+}
+
+.description{
+    text-align:center;
+    color:#ffffff;
+    font-size:21px;
+    line-height:34px;
+    margin-bottom:35px;
+}
+
+.info{
+    border:2px dashed #7CFC00;
+    border-radius:22px;
+    padding:28px;
+    margin-bottom:30px;
+}
+
+.label{
+    color:#7CFC00;
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.value{
+    color:#ffffff;
+    font-size:34px;
+    font-weight:800;
+    margin-bottom:30px;
+    word-break:break-word;
+}
+
+.password{
+    color:#ffffff;
+    font-size:30px;
+    font-weight:800;
+}
+
+button{
+    width:100%;
+    height:72px;
+    border:none;
+    border-radius:18px;
+    background:linear-gradient(180deg,#b6ff00,#7CFC00);
+    color:#000;
+    font-size:28px;
+    font-weight:900;
+    cursor:pointer;
+    transition:.2s;
+    box-shadow:0 0 20px rgba(124,252,0,0.35);
+}
+
+button:hover{
+    transform:scale(1.02);
+}
+
+.success{
+    display:none;
+    text-align:center;
+    color:#00ff66;
+    font-size:24px;
+    margin-top:20px;
+    font-weight:800;
+}
+
+.bottom-line{
+    width:100%;
+    height:2px;
+    background:#7CFC00;
+    margin:35px 0 25px 0;
+    border-radius:50px;
+    box-shadow:0 0 15px #7CFC00;
+}
+
+.footer{
+    text-align:center;
+    color:#7CFC00;
+    font-size:22px;
+    font-weight:700;
+}
+
+.footer2{
+    text-align:center;
+    color:#8d8d8d;
+    font-size:18px;
+    margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="title">
+WIFI
+</div>
+
+<div class="subtitle">
+Conecte-se com facilidade
+</div>
+
+<div class="line"></div>
+
+<div class="description">
+Aproveite nossa internet rápida e estável para navegar sem limites!
+</div>
+
+<div class="info">
+
+<div class="label">
+REDE WI-FI
+</div>
+
+<div class="value">
+FX Clientes
+</div>
+
+<div class="label">
+SENHA
+</div>
+
+<div class="password" id="senha">
+clientes2026
+</div>
+
+</div>
+
+<button onclick="copiarSenha()">
+COPIAR SENHA
+</button>
+
+<div class="success" id="success">
+✓ Senha copiada com sucesso!
+</div>
+
+<div class="bottom-line"></div>
+
+<div class="footer">
+❤ Obrigado pela preferência!
+</div>
+
+<div class="footer2">
+Aproveite sua conexão.
+</div>
+
+</div>
+
+<script>
+
+function copiarSenha(){
+
+    let senha = document.getElementById("senha").innerText;
+
+    navigator.clipboard.writeText(senha);
+
+    let success = document.getElementById("success");
+
+    success.style.display = "block";
+
+}
+
+</script>
+
+</body>
+</html>
